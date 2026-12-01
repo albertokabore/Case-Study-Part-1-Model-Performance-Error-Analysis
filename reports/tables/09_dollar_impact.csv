@@ -1,0 +1,12 @@
+,f1,cost
+threshold,0.226,0.194
+n_fn,3913,3131
+n_fp,11546,14818
+fn_loss_usd,2.70301e+07,2.12454e+07
+fp_forgone_income_usd,3.32589e+07,4.02122e+07
+tp_loss_avoided_usd,4.9714e+07,5.54987e+07
+approve_all_loss_usd,7.67441e+07,7.67441e+07
+approve_all_income_usd,7.93236e+07,7.93236e+07
+policy_net_usd,1.84712e+07,1.73739e+07
+approve_all_net_usd,2.06712e+06,2.06712e+06
+approval_rate,0.667646,0.588756

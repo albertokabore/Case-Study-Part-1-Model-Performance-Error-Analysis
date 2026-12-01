@@ -1,0 +1,16 @@
+[project]
+name = "credit-risk-validation"
+version = "1.0.0"
+description = "Case Study Part 1 - credit risk model performance, validation, resampling and error analysis (Lending Club / Kaggle ranadeep/credit-risk-dataset)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = [
+    "ignore::sklearn.exceptions.ConvergenceWarning",
+    "ignore::FutureWarning",
+]
+
+[tool.ruff]
+line-length = 120

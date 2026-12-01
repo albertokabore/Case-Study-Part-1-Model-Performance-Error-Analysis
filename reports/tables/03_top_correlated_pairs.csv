@@ -1,0 +1,16 @@
+level_0,level_1,spearman,abs_r
+revol_util,revol_util_calc,0.978422,0.978422
+pub_rec,has_public_record,0.977877,0.977877
+grade_num,sub_grade_num,0.974735,0.974735
+int_rate,sub_grade_num,0.973262,0.973262
+log_loan_amnt,log_installment,0.969395,0.969395
+loan_to_income,installment_to_income,0.963458,0.963458
+delinq_2yrs,recent_delinquency_24m,0.953771,0.953771
+int_rate,grade_num,0.949481,0.949481
+inq_last_6mths,inq_x_revol_util,0.936597,0.936597
+int_rate,int_rate_x_term,0.927393,0.927393
+sub_grade_num,int_rate_x_term,0.91642,0.91642
+dti,dti_with_new_loan,0.910876,0.910876
+loan_to_income,lti_x_int_rate,0.893954,0.893954
+grade_num,int_rate_x_term,0.893153,0.893153
+installment_to_income,lti_x_int_rate,0.868209,0.868209

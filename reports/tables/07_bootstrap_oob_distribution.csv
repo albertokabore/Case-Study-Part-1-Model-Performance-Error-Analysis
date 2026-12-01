@@ -1,0 +1,15 @@
+model,metric,mean,sd,p2.5,p97.5
+Logistic regression,roc_auc,0.697466,0.0055971,0.685105,0.707353
+Logistic regression,pr_auc,0.330414,0.00902567,0.311078,0.346696
+Logistic regression,f1,0.132762,0.0124823,0.104109,0.152798
+Logistic regression,recall,0.0777702,0.00836828,0.0597818,0.0925824
+Logistic regression,precision,0.458583,0.0304842,0.39645,0.513535
+Logistic regression,brier,0.138933,0.00222661,0.134217,0.143231
+Logistic regression,accuracy,0.815051,0.00367923,0.807555,0.822896
+Hist. gradient boosting,roc_auc,0.685579,0.00566011,0.674344,0.697035
+Hist. gradient boosting,pr_auc,0.318483,0.00852684,0.301742,0.334459
+Hist. gradient boosting,f1,0.151346,0.0128044,0.128304,0.177529
+Hist. gradient boosting,recall,0.0917682,0.00905102,0.076522,0.110281
+Hist. gradient boosting,precision,0.43539,0.0275452,0.375904,0.49838
+Hist. gradient boosting,brier,0.141373,0.00232123,0.136709,0.145872
+Hist. gradient boosting,accuracy,0.812646,0.00377553,0.805282,0.819819

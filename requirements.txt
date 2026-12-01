@@ -1,0 +1,16 @@
+# Versions used to produce the committed results (Python 3.11).
+numpy==2.3.2
+pandas==2.3.2
+scipy==1.16.3
+scikit-learn==1.7.2
+imbalanced-learn==0.14.2
+matplotlib==3.9.2
+pyarrow==26.0.1
+joblib
+kagglehub==1.0.3
+jupyter
+nbconvert
+pytest
+statsmodels  # reference implementation used in tests
+nbformat
+python-docx==1.2.0

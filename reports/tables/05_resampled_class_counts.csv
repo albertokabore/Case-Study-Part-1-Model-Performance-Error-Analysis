@@ -1,0 +1,10 @@
+method,n_rows,n_default,n_non_default,default_share
+None (baseline),32000,5881,26119,0.183781
+Class weighting,32000,5881,26119,0.183781
+Random oversampling,52238,26119,26119,0.5
+Random undersampling,11762,5881,5881,0.5
+SMOTE,52238,26119,26119,0.5
+ADASYN,54152,28033,26119,0.517672
+Tomek links,30623,5881,24742,0.192045
+SMOTE-ENN,35706,24849,10857,0.695933
+SMOTE-Tomek,52190,26095,26095,0.5

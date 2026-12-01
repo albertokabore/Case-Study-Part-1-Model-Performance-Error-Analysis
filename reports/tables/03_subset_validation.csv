@@ -1,0 +1,6 @@
+subset,n_features,roc_auc_mean,pr_auc_mean,brier_mean,roc_auc_sd,pr_auc_sd
+All engineered features,75,0.705162,0.346512,0.218139,0.0111815,0.0169619
+Consensus (>=2 of 3 methods),57,0.705376,0.347242,0.218135,0.011649,0.0190869
+RFECV only,63,0.705065,0.347062,0.21813,0.0115077,0.0180477
+LASSO only,47,0.70581,0.347897,0.218095,0.0118016,0.0190732
+Mutual information top 55,55,0.704535,0.345195,0.218297,0.0115095,0.0167321

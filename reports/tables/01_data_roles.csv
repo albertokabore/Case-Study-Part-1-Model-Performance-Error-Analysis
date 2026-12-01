@@ -1,0 +1,6 @@
+,rows,default_rate
+development (80%),205551,0.183808
+test hold-out (20%),51388,0.183817
+selection sample,20000,0.1838
+experiment sample,40000,0.1838
+remaining dev pool,145551,0.183812

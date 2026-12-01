@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- project specific ---
+# Raw / processed Kaggle data (~440 MB) - downloaded by credit_risk.data.locate_raw_csv
+data/
+# Stage caches and the pickled final model (large, regenerable)
+reports/cache/
+# Temporary Microsoft Office lock files
+~$*

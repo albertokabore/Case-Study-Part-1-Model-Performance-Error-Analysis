@@ -1,0 +1,5 @@
+scheme,repeats,roc_auc_estimate_mean,roc_auc_estimate_sd_across_seeds,roc_auc_mean_fold_sd,pr_auc_estimate_sd_across_seeds,pr_auc_mean_fold_sd,mean_fold_pos_rate_sd,mean_seconds_per_run
+KFold (k=10),20,0.70573,0.000258417,0.0104531,0.000497483,0.0176767,0.00624236,21.1644
+KFold (k=5),20,0.705518,0.000475788,0.00682683,0.000747248,0.011859,0.00420678,9.7791
+Stratified KFold (k=10),20,0.705588,0.0002336,0.00874552,0.000304673,0.0129057,0.000105409,22.356
+Stratified KFold (k=5),20,0.705354,0.000379595,0.00600066,0.000426194,0.00880551,6.84653e-05,11.1038

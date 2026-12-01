@@ -1,0 +1,4 @@
+verification_status,n,default_rate,mean_pred_pd,flag_rate,fnr (missed defaults),fpr (good declined),error_rate
+Not Verified,17535,0.147591,0.154363,0.207186,0.582689,0.170804,0.231594
+Source Verified,15120,0.186508,0.201976,0.356415,0.385816,0.297317,0.313823
+Verified,18733,0.215555,0.226365,0.430097,0.326152,0.363117,0.355149

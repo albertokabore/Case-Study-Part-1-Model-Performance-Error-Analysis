@@ -1,0 +1,10 @@
+model_a,model_b,metric,mean_diff_a_minus_b,t,p_value
+Logistic regression,Random forest,roc_auc,0.000650899,0.469118,0.650141
+Logistic regression,Random forest,pr_auc,-0.00026546,-0.114088,0.911672
+Logistic regression,Random forest,f1,0.0357924,7.93373,2.36543e-05
+Logistic regression,Hist. gradient boosting,roc_auc,-0.000600115,-0.385733,0.708653
+Logistic regression,Hist. gradient boosting,pr_auc,-0.000866832,-0.241096,0.814884
+Logistic regression,Hist. gradient boosting,f1,-0.0217895,-3.56616,0.00606055
+Random forest,Hist. gradient boosting,roc_auc,-0.00125101,-0.62475,0.547645
+Random forest,Hist. gradient boosting,pr_auc,-0.000601373,-0.162884,0.874208
+Random forest,Hist. gradient boosting,f1,-0.0575819,-12.69,4.77595e-07

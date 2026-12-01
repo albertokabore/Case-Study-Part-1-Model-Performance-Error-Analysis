@@ -1,0 +1,11 @@
+model,estimator,misclassification_error,one_minus_auc
+Logistic regression,apparent (resubstitution),0.1782,0.274508
+Logistic regression,OOB / leave-one-out bootstrap,0.184508,0.302534
+Logistic regression,.632,0.182186,0.292221
+Logistic regression,.632+,0.18266,0.29307
+Logistic regression,no-information rate,0.200065,0.5
+Hist. gradient boosting,apparent (resubstitution),0.148,0.127129
+Hist. gradient boosting,OOB / leave-one-out bootstrap,0.186876,0.314421
+Hist. gradient boosting,.632,0.17257,0.245498
+Hist. gradient boosting,.632+,0.179471,0.272339
+Hist. gradient boosting,no-information rate,0.213238,0.5
